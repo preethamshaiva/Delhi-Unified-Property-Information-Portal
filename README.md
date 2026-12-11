@@ -14,7 +14,7 @@ A Unified Digital Platform for Delhi Property Information
 
 Access the deployed application:
 
-https://upip-delhi-preethkmj.embarko.app/
+[https://upip-delhi-preethkmj.embarko.app/](https://upip-delhi-property-portal.embarko.app)
 
 GitHub Repository:
 
